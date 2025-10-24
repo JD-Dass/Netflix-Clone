@@ -1,0 +1,84 @@
+.title-cards{
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.title-cards h2{
+    margin-bottom: 8px;
+}
+
+.card-list{
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+}
+
+.card-list::-webkit-scrollbar{
+    display: none;
+}
+
+.card-list img{
+    width: 250px;
+    height: 150px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.card-list .card{
+    position: relative;
+}
+
+.card-list .card p{
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+}
+
+@media (max-width:1200px) {
+    .title-cards{
+        margin-top: 20px;
+        margin-bottom: 16px;
+    }
+    .title-cards h2{
+        font-size: 20px;
+        margin-bottom: 6px;
+    }
+    .card-list{
+        gap: 8px;
+    }
+    .card-list img{
+        width: 200px;
+        height: 120px;
+    }
+    .card-list .card p{
+        font-size: 16px;
+    }
+}
+@media (max-width:900px) {
+    .hero-caption .title-cards{
+        margin-top: 30px;
+        margin-bottom: 12px;
+        display: none;
+    }
+    .title-cards{
+        margin-top: 16px;
+        margin-bottom: 14px;
+    }
+    .title-cards h2{
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+    .card-list{
+        gap: 6px;
+    }
+    .card-list img{
+        width: 150px;
+        height: 85px;
+    }
+    .card-list .card p{
+        font-size: 12px;
+    }
+}

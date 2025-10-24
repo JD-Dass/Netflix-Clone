@@ -1,0 +1,126 @@
+.hero{
+    position: relative;
+}
+
+.banner-img{
+    width: 100%;
+    /* height: 100vh; */
+    mask-image: linear-gradient(to right, transparent, black 75%);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 75%);
+}
+
+.hero-caption{
+    position: absolute;
+    width: 100%;
+    padding-left: 6%;
+    bottom: 0;
+}
+
+.caption-img{
+    width:200px;
+    max-width: 200px;
+}
+
+.hero-caption P{
+    max-width: 700PX;
+    font-size: 17PX;
+    margin-bottom: 20PX;
+}
+
+.hero-btns{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.hero-btns .btn img{
+    width: 25px;
+}
+
+.hero-btns .btn{
+    border: 0;
+    outline: 0;
+    padding: 8px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hero-btns .dark-btn{
+    color: #fff;
+    background: #6d6d6eb3;
+}
+
+.hero-btns .btn:hover{
+    background: #ffffffbf;
+}
+
+.hero-btns .btn.dark-btn:hover{
+    background: #6d6d6e66;
+}
+
+.more-cards{
+    padding-left: 6%;
+}
+
+@media (max-width:1200px){
+    .caption-img{
+        width:160px;
+        margin-top: 50px;
+    }
+    .hero-caption P{
+        max-width: 560PX;
+        font-size: 14PX;
+        margin-bottom: 16PX;
+    }
+    .hero-btns{
+        gap: 8px;
+        margin-bottom: 40px;
+    }
+    .hero-btns .btn img{
+        width: 20px;
+    }
+    .hero-btns .btn{
+        padding: 6px 16px;
+        gap: 8px;
+        font-size: 12px;
+        font-weight: 500;
+    }
+}
+@media (max-width:900px){
+
+    .caption-img{
+        width: 120px;
+    }
+    .hero-caption P{
+        max-width: 420PX;
+        margin-bottom: 12PX;
+    }
+    .hero-btns{
+        gap: 6px;
+        margin-bottom: 30px;
+    }
+    .hero-btns .btn{
+        padding: 4.5px 12px;
+        gap: 6px;
+    }
+}
+@media (max-width:600px){
+    .caption-img{
+        display: none;
+    }
+    .hero-caption P{
+        font-size: 8px;
+        max-width: 277px;
+        margin-bottom: 8PX;
+    }
+    .hero-btns{
+        gap: 4px;
+        margin-bottom: 20px;
+    }
+}
